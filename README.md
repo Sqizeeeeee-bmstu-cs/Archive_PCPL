@@ -17,3 +17,9 @@
 |---|--------|
 | RK 1 | [Открыть](https://github.com/Sqizeeeeee-bmstu-cs/term3-pcpl-rk1) |
 
+
+#### Проект
+
+| № | Ссылка |
+|---|--------|
+| AI-Buddy | [Открыть](https://github.com/Sqizeeeeee/AI-buddy) |
