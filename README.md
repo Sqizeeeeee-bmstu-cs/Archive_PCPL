@@ -16,6 +16,7 @@
 | № | Ссылка |
 |---|--------|
 | RK 1 | [Открыть](https://github.com/Sqizeeeeee-bmstu-cs/term3-pcpl-rk1) |
+| RK 2 | [Открыть](https://github.com/Sqizeeeeee-bmstu-cs/term3-PCPL-RK2) |
 
 
 #### Проект
